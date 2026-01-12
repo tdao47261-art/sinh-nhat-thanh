@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Chúc mừng sinh nhật Thành 18 tuổi 🎂</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle, #fff176, #ff5252);
+    font-family: 'Comic Sans MS', cursive;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    animation: zoomIn 1s ease;
+}
+
+@keyframes zoomIn {
+    0% {transform: scale(0); rotate: 360deg;}
+    100% {transform: scale(1); rotate: 0deg;}
+}
+
+h1 {
+    color: #ff1744;
+    font-size: 42px;
+}
+
+h2 {
+    color: #2979ff;
+    animation: shake 0.8s infinite;
+}
+
+@keyframes shake {
+    0% {transform: translateX(0);}
+    25% {transform: translateX(-5px);}
+    50% {transform: translateX(5px);}
+    75% {transform: translateX(-5px);}
+    100% {transform: translateX(0);}
+}
+
+p {
+    font-size: 18px;
+    color: #333;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    background: #00c853;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00a344;
+}
+
+.emoji {
+    position: absolute;
+    font-size: 30px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% {transform: translateY(-50px) rotate(0deg);}
+    100% {transform: translateY(110vh) rotate(360deg);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🎉 CHÚC MỪNG SINH NHẬT 🎉</h1>
+    <h2>🎂 THÀNH – 18 TUỔI 🎂</h2>
+
+    <p>
+        🎈 Chúc mừng Thành chính thức:<br>
+        ✅ Đủ tuổi chịu trách nhiệm với đời <br>
+        ❌ Nhưng chưa chắc chịu trách nhiệm với bản thân 🤣<br><br>
+
+        Chúc bạn:
+        💸 Tiền vô như nước<br>
+        🧠 Não không lag<br>
+        ❤️ Tình duyên không crash<br>
+        🍻 Nhậu ít thôi nhưng vui nhiều 😆
+    </p>
+
+    <button onclick="party()">BẤM ĐỂ PHÁ LÀNG 🎊</button>
+</div>
+
+<script>
+function party() {
+    const emojis = ["😂","🎉","🍺","💸","🎂","😜","🔥","💥"];
+    for (let i = 0; i < 120; i++) {
+        const e = document.createElement("div");
+        e.className = "emoji";
+        e.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+        e.style.left = Math.random() * 100 + "vw";
+        e.style.animationDuration = (Math.random() * 2 + 2) + "s";
+        e.style.fontSize = (Math.random() * 25 + 20) + "px";
+        document.body.appendChild(e);
+
+        setTimeout(() => e.remove(), 4000);
+    }
+
+    alert("🎉 Thành 18 tuổi rồi đó! Nhớ sống cho đàng hoàng nha 😂");
+}
+</script>
+
+</body>
+</html>
